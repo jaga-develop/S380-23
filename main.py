@@ -1,2 +1,2 @@
-from jasurxudayberdiyev import check_year
-
+import jasurxudayberdiyev 
+print(jasurxudayberdiyev.check_year(480))
